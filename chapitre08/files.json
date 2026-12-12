@@ -5,6 +5,7 @@
     "dashboard/chapters.py": "app/dashboard/chapters.py",
     "dashboard/loader.py": "app/dashboard/loader.py",
     "dashboard/ui.py": "app/dashboard/ui.py",
+    "dashboard/style.css": "app/dashboard/style.css",
     "src/qhse/__init__.py": "app/src/qhse/__init__.py",
     "src/qhse/config.py": "app/src/qhse/config.py",
     "src/qhse/data.py": "app/src/qhse/data.py",

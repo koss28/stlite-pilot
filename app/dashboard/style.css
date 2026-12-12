@@ -1,7 +1,9 @@
-/* Styles du pilote stlite (le guide lu surtout sur TÉLÉPHONE).
-   stlite dessine Streamlit directement dans la page (pas d'iframe) : ces règles s'appliquent aux
-   pages du guide sans modifier leur code. Le préfixe #root rend chaque règle plus forte que les
-   classes générées par Streamlit.
+/* Styles communs du « Guide statistique de l'atelier » (lu surtout sur TÉLÉPHONE).
+   Chargés par ui.page_setup() en tête de chaque page : une seule feuille pour tout le site.
+   Mis au point dans le pilote stlite (branche exp/stlite-pilot), puis repris ici tels quels.
+   Le préfixe #root (la racine de l'application Streamlit) rend chaque règle plus forte que les
+   classes générées par Streamlit. Les sélecteurs [data-testid=…] dépendent de la version de
+   Streamlit : à revérifier après une mise à jour.
 
    A. Titres plus petits : sur un écran de 390 px, un titre de 44 px prend trois lignes.
    B. Liens vers les pages (st.page_link) en « cartes » : on voit tout de suite où toucher.

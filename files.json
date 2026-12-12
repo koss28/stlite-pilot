@@ -5,6 +5,7 @@
     "dashboard/chapters.py": "app/dashboard/chapters.py",
     "dashboard/loader.py": "app/dashboard/loader.py",
     "dashboard/ui.py": "app/dashboard/ui.py",
+    "dashboard/style.css": "app/dashboard/style.css",
     "dashboard/pages/01_Moyenne_et_dispersion.py": "app/dashboard/pages/01_Moyenne_et_dispersion.py",
     "dashboard/pages/02_Capabilite_Cp_Cpk.py": "app/dashboard/pages/02_Capabilite_Cp_Cpk.py",
     "dashboard/pages/03_Echantillonnage_TCL.py": "app/dashboard/pages/03_Echantillonnage_TCL.py",
