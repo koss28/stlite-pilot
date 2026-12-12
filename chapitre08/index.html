@@ -6,6 +6,8 @@
   <title>Proportions et χ² · Guide statistique de l'atelier (pilote stlite)</title>
   <!-- stlite 1.14.0 (version figée : la documentation déconseille « latest » en production) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.14.0/build/stlite.css">
+  <!-- Styles du pilote (titres plus petits, liens en cartes), APRÈS ceux de stlite -->
+  <link rel="stylesheet" href="guide.css">
   <style>
     /* Écran de chargement : au-dessus de l'application tant que le chapitre n'est pas affiché */
     #splash {
@@ -25,7 +27,7 @@
 <body>
   <div id="splash" role="status" aria-live="polite">
     <div class="spinner"></div>
-    <div><strong>Chargement… jusqu'à 15 secondes</strong></div>
+    <div><strong>Chargement… 20 à 30 secondes</strong></div>
     <small id="splash-detail">Python démarre dans votre navigateur (aucun serveur) :
       le premier chargement télécharge l'environnement, les suivants sont plus rapides.</small>
   </div>
