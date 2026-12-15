@@ -1,15 +1,10 @@
-# Pilote stlite — Guide statistique de l'atelier
+# Pilote stlite — archivé
 
-Expérience : le [Guide statistique de l'atelier](https://github.com/koss28/qhse-analytics-demo)
-exécuté **entièrement dans le navigateur** avec [stlite](https://github.com/whitphx/stlite) 1.14.0
-(Streamlit sur Pyodide), sans serveur Python.
+Ce dépôt a servi au pilote du [Guide statistique de l'atelier](https://github.com/koss28/qhse-analytics-demo)
+sans serveur (décembre 2026). Le guide est maintenant construit et publié automatiquement
+depuis le dépôt principal :
 
-- https://koss28.github.io/stlite-pilot/ : le guide complet (accueil + 14 pages) ;
-- https://koss28.github.io/stlite-pilot/chapitre08/ : le chapitre 8 seul (premier pilote).
+👉 https://koss28.github.io/qhse-analytics-demo/
 
-Ce dépôt contient uniquement les sites construits (`python stlite_pilot/build.py --target guide`
-et `--target chapitre08`, branche `exp/stlite-pilot` du dépôt principal) : ne pas le modifier à
-la main.
-
-- `.nojekyll` : sans lui, GitHub Pages ignore les fichiers commençant par `_` (`__init__.py`).
-- Toutes les données, personnes et références sont inventées.
+Les anciennes adresses (`/stlite-pilot/` et `/stlite-pilot/chapitre08/`) redirigent vers la
+nouvelle. Historique du pilote : `docs/stlite_pilot_results.md` dans le dépôt principal.
